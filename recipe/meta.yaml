@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-starlette" %}
-{% set version = "0.66b3" %}
+{% set version = "0.67b1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_starlette-{{ version }}.tar.gz
-  sha256: d44a8efe8e1926557f292fcbc81d0e7d7ee7a8c26b2cc2fe1a434920a970ce74
+  sha256: 18cc65eb3f456409df0cff02fb4dd88c9e7462359e6a0ceabd88e632aa7e3a8d
 
 build:
   noarch: python
@@ -22,10 +22,10 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation-asgi ==0.66b3
-    - opentelemetry-instrumentation ==0.66b3
-    - opentelemetry-semantic-conventions ==0.66b3
-    - opentelemetry-util-http ==0.66b3
+    - opentelemetry-instrumentation-asgi ==0.67b1
+    - opentelemetry-instrumentation ==0.67b1
+    - opentelemetry-semantic-conventions ==0.67b1
+    - opentelemetry-util-http ==0.67b1
     # - starlette ~=0.13.0
     # - requests ~=2.23
     # - opentelemetry-test-utils ==0.37b0
@@ -80,6 +80,7 @@ requirements:
     # - starlette <0.15,>=0.13
     # - starlette <0.15,>=0.13
     # - starlette <0.15,>=0.13
+    # - starlette >=0.13
     # - starlette >=0.13
     # - starlette >=0.13
     # - starlette >=0.13
